@@ -22,10 +22,10 @@
     "lint:fix": "oxlint --fix"
   },
   "devDependencies": {
-    "@types/node": "^24.19.2",
-    "oxlint": "^1.90.0",
+    "@types/node": "^24.19.4",
+    "oxlint": "^1.95.0",
     "typescript": "^7.0.2",
-    "vitest": "^5.0.5"
+    "vitest": "^5.1.2"
   },
   "license": "MIT"
 }
